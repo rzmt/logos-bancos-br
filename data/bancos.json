@@ -1623,16 +1623,6 @@
       "logo": null
     },
     {
-      "ispb": "07512441",
-      "compe": "189",
-      "compe4": "0189",
-      "name": "HS FINANCEIRA S/A CREDITO, FINANCIAMENTO E INVESTIMENTOS",
-      "shortName": "HS FINANCEIRA",
-      "displayName": null,
-      "pix": null,
-      "logo": null
-    },
-    {
       "ispb": "03973814",
       "compe": "190",
       "compe4": "0190",
@@ -2213,16 +2203,10 @@
       "ispb": "11581339",
       "compe": "274",
       "compe4": "0274",
-      "name": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA.",
-      "shortName": "BMP SCMEPP LTDA",
+      "name": "BMP SOCIEDADE DE CRÉDITO AO MICROEMPREENDEDOR E A EMPRESA DE PEQUENO PORTE LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "shortName": "BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "displayName": "BMP",
-      "pix": {
-        "spiParticipationType": "Direta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Sociedade de Crédito ao Microempreendedor",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": {
         "png": "logos/png/11581339.png",
         "svg": "logos/svg/11581339.svg",
@@ -3077,9 +3061,9 @@
           "type": "openfinance",
           "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
           "cnpj": "09089356000118",
-          "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-          "sha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
-          "updatedAt": "2026-07-17"
+          "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+          "sha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
+          "updatedAt": "2026-12-07"
         }
       }
     },
@@ -3412,16 +3396,6 @@
           "updatedAt": "2026-07-17"
         }
       }
-    },
-    {
-      "ispb": "03215790",
-      "compe": "387",
-      "compe4": "0387",
-      "name": "Banco Toyota do Brasil S.A.",
-      "shortName": "BCO TOYOTA DO BRASIL S.A.",
-      "displayName": null,
-      "pix": null,
-      "logo": null
     },
     {
       "ispb": "17184037",
@@ -4710,9 +4684,9 @@
           "type": "openfinance",
           "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
           "cnpj": "09089356000118",
-          "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-          "sha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
-          "updatedAt": "2026-07-17"
+          "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+          "sha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
+          "updatedAt": "2026-12-07"
         }
       }
     },
@@ -5046,16 +5020,10 @@
       "ispb": "34337707",
       "compe": "531",
       "compe4": "0531",
-      "name": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A",
-      "shortName": "BMP SCD S.A.",
+      "name": "BMP SOCIEDADE DE CRÉDITO DIRETO S.A - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "shortName": "BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "displayName": "BMP",
-      "pix": {
-        "spiParticipationType": "Direta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Sociedade de Crédito Direto",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": {
         "png": "logos/png/34337707.png",
         "svg": "logos/svg/34337707.svg",
@@ -5242,8 +5210,8 @@
       "ispb": "18189547",
       "compe": "542",
       "compe4": "0542",
-      "name": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS LTDA",
-      "shortName": "CLOUDWALK IP LTDA",
+      "name": "CLOUDWALK INSTITUIÇÃO DE PAGAMENTO E SERVICOS S.A.",
+      "shortName": "CLOUDWALK IP S.A.",
       "displayName": "InfinitePay",
       "pix": {
         "spiParticipationType": "Direta",
@@ -5605,16 +5573,10 @@
       "ispb": "12473687",
       "compe": "569",
       "compe4": "0569",
-      "name": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA",
-      "shortName": "CONTA PRONTA IP",
+      "name": "CONTA PRONTA INSTITUICAO DE PAGAMENTO LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "shortName": "CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "displayName": null,
-      "pix": {
-        "spiParticipationType": "Direta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Instituição de Pagamento",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": null
     },
     {
@@ -5660,13 +5622,7 @@
       "name": "A55 SOCIEDADE DE CRÉDITO DIRETO S.A.",
       "shortName": "A55 SCD S.A.",
       "displayName": null,
-      "pix": {
-        "spiParticipationType": "Direta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Sociedade de Crédito Direto",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": null
     },
     {
@@ -6659,16 +6615,10 @@
       "ispb": "08482873",
       "compe": "673",
       "compe4": "0673",
-      "name": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE",
-      "shortName": "CCR DO AGRESTE ALAGOANO",
+      "name": "COOPERATIVA DE CRÉDITO RURAL DO AGRESTE ALAGOANO - COOPERAGRE - EM LIQUIDAÇÃO EXTRAJUDICIAL",
+      "shortName": "CCR DO AGRESTE ALAGOANO - EM LIQUIDAÇÃO EXTRAJUDICIAL",
       "displayName": null,
-      "pix": {
-        "spiParticipationType": "Direta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Cooperativa de Crédito",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": null
     },
     {
@@ -6805,7 +6755,13 @@
       "name": "MONERY INSTITUICAO DE PAGAMENTO S.A.",
       "shortName": "MONERY IP S.A.",
       "displayName": null,
-      "pix": null,
+      "pix": {
+        "spiParticipationType": "Direta",
+        "pixParticipationType": "Facultativa",
+        "modality": "Provedor de Conta Transacional",
+        "institutionType": "Instituição de Pagamento",
+        "authorizedByBcb": true
+      },
       "logo": null
     },
     {
@@ -7600,16 +7556,6 @@
       "logo": null
     },
     {
-      "ispb": "20833992",
-      "compe": "772",
-      "compe4": "0772",
-      "name": "COOPERATIVA DE CRÉDITO MÚTUO DOS EMPREGADOS DO CENTRO UNIVERSITÁRIO NEWTON PAIVA LTDA. - CREDIPAIVA - EM LIQUIDAÇÃO EXTRAJUDICIAL",
-      "shortName": "CC MECUNP - EM LIQUIDAÇÃO EXTRAJUDICIAL",
-      "displayName": null,
-      "pix": null,
-      "logo": null
-    },
-    {
       "ispb": "53908413",
       "compe": "773",
       "compe4": "0773",
@@ -7674,6 +7620,16 @@
       }
     },
     {
+      "ispb": "44650156",
+      "compe": "776",
+      "compe4": "0776",
+      "name": "ONCRED - SOCIEDADE DE CRÉDITO DIRETO S.A.",
+      "shortName": "ONCRED - SCD S.A.",
+      "displayName": null,
+      "pix": null,
+      "logo": null
+    },
+    {
       "ispb": "58674454",
       "compe": "778",
       "compe4": "0778",
@@ -7729,6 +7685,22 @@
           "updatedAt": "2026-07-17"
         }
       }
+    },
+    {
+      "ispb": "17768068",
+      "compe": "784",
+      "compe4": "0784",
+      "name": "PINPAG INSTITUIÇÃO DE PAGAMENTO S.A.",
+      "shortName": "PINPAG IP S.A.",
+      "displayName": null,
+      "pix": {
+        "spiParticipationType": "Indireta",
+        "pixParticipationType": "Facultativa",
+        "modality": "Provedor de Conta Transacional",
+        "institutionType": "Instituição de Pagamento",
+        "authorizedByBcb": true
+      },
+      "logo": null
     },
     {
       "ispb": "53058329",
@@ -7882,6 +7854,32 @@
       "logo": null
     },
     {
+      "ispb": "48786608",
+      "compe": "796",
+      "compe4": "0796",
+      "name": "ASAAS SOCIEDADE DE CRÉDITO, FINANCIAMENTO E INVESTIMENTO S.A.",
+      "shortName": "ASAAS CFI S.A",
+      "displayName": null,
+      "pix": null,
+      "logo": null
+    },
+    {
+      "ispb": "01648418",
+      "compe": "798",
+      "compe4": "0798",
+      "name": "NSTECH IP INSTITUICAO DE PAGAMENTO S.A.",
+      "shortName": "NSTECH IP S.A.",
+      "displayName": null,
+      "pix": {
+        "spiParticipationType": "Indireta",
+        "pixParticipationType": "Facultativa",
+        "modality": "Provedor de Conta Transacional",
+        "institutionType": "Instituição de Pagamento",
+        "authorizedByBcb": true
+      },
+      "logo": null
+    },
+    {
       "ispb": "25021356",
       "compe": "803",
       "compe4": "0803",
@@ -7930,6 +7928,26 @@
       "compe4": "0805",
       "name": "BANCO DE DESENVOLVIMENTO DE MINAS GERAIS S.A.-BDMG",
       "shortName": "BCO DES. DE MG S.A.",
+      "displayName": null,
+      "pix": null,
+      "logo": null
+    },
+    {
+      "ispb": "63822040",
+      "compe": "807",
+      "compe4": "0807",
+      "name": "GUARDIAN SOCIEDADE DE CRÉDITO DIRETO S.A.",
+      "shortName": "GUARDIAN SCD S.A.",
+      "displayName": null,
+      "pix": null,
+      "logo": null
+    },
+    {
+      "ispb": "40867163",
+      "compe": "808",
+      "compe4": "0808",
+      "name": "RENDIMENTO SOCIEDADE DE CRÉDITO DIRETO S.A.",
+      "shortName": "RENDIMENTO SCD",
       "displayName": null,
       "pix": null,
       "logo": null
