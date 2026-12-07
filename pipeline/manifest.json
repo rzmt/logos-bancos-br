@@ -642,10 +642,10 @@
     "compe4": "0507",
     "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
     "cnpj": "09089356000118",
-    "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-    "sourceSha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
+    "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+    "sourceSha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
     "svg": true,
-    "updatedAt": "2026-07-17"
+    "updatedAt": "2026-12-07"
   },
   "37241230": {
     "compe4": "0404",
@@ -1605,10 +1605,10 @@
     "compe4": "0364",
     "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
     "cnpj": "09089356000118",
-    "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-    "sourceSha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
+    "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+    "sourceSha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
     "svg": true,
-    "updatedAt": "2026-07-17"
+    "updatedAt": "2026-12-07"
   },
   "09274232": {
     "compe4": "0014",
