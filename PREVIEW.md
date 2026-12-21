@@ -2,7 +2,7 @@
 
 > Arquivo gerado automaticamente pelo pipeline (`npm run pipeline`) — não editar à mão.
 
-**180** instituições com logo próprio · **443** afiliadas usando o logo do seu sistema cooperativo · **445** sem logo nas fontes oficiais.
+**181** instituições com logo próprio · **438** afiliadas usando o logo do seu sistema cooperativo · **444** sem logo nas fontes oficiais.
 
 ## Logos próprios
 
@@ -14,7 +14,7 @@
 | <img src="logos/png/33657248.png" width="40" alt="BNDES"> | 0007 | 33657248 | BNDES | Site oficial (revisado) |
 | <img src="logos/png/61809182.png" width="40" alt="UBS Corretora"> | 0011 | 61809182 | UBS Corretora (UBS (BRASIL) CORRETORA DE VALORES S.A.) | Site oficial (revisado) |
 | <img src="logos/png/09274232.png" width="40" alt="State Street"> | 0014 | 09274232 | State Street (STATE STREET BR S.A. BCO COMERCIAL) | Site oficial (revisado) |
-| <img src="logos/png/02819125.png" width="40" alt="UBS BB Corretora"> | 0015 | 02819125 | UBS BB Corretora (UBS BB CCTVM S.A.) | Site oficial (revisado) |
+| <img src="logos/png/02819125.png" width="40" alt="UBS BB Corretora"> | 0015 | 02819125 | UBS BB Corretora (UBS BB CTVM) | Site oficial (revisado) |
 | <img src="logos/png/42272526.png" width="40" alt="BNY Mellon"> | 0017 | 42272526 | BNY Mellon (BNY MELLON BCO S.A.) | Site oficial (revisado) |
 | <img src="logos/png/28127603.png" width="40" alt="Banestes"> | 0021 | 28127603 | Banestes (BCO BANESTES S.A.) | Open Finance — BCO BANESTES S.A. |
 | <img src="logos/png/03323840.png" width="40" alt="Banco Alfa"> | 0025 | 03323840 | Banco Alfa (BCO ALFA S.A.) | Site oficial (revisado) |
@@ -71,7 +71,7 @@
 | <img src="logos/png/33644196.png" width="40" alt="Fator"> | 0265 | 33644196 | Fator (BCO FATOR S.A.) | Site oficial (revisado) |
 | <img src="logos/png/14511781.png" width="40" alt="Bari"> | 0268 | 14511781 | Bari (BARI CIA HIPOTECÁRIA) | Site oficial (revisado) |
 | <img src="logos/png/53518684.png" width="40" alt="HSBC"> | 0269 | 53518684 | HSBC (BCO HSBC S.A.) | Site oficial (revisado) |
-| <img src="logos/png/11581339.png" width="40" alt="BMP"> | 0274 | 11581339 | BMP (BMP SCMEPP LTDA) | Open Finance — MONEY PLUS SCMEPP LTDA |
+| <img src="logos/png/11581339.png" width="40" alt="BMP"> | 0274 | 11581339 | BMP (BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL) | Open Finance — MONEY PLUS SCMEPP LTDA |
 | <img src="logos/png/11970623.png" width="40" alt="Senff"> | 0276 | 11970623 | Senff (BCO SENFF S.A.) | Site oficial (revisado) |
 | <img src="logos/png/08561701.png" width="40" alt="PagBank"> | 0290 | 08561701 | PagBank (PAGSEGURO INTERNET IP S.A.) | Open Finance — PAGSEGURO |
 | <img src="logos/png/28650236.png" width="40" alt="Galapagos Capital"> | 0292 | 28650236 | Galapagos Capital (GALAPAGOS DTVM S.A.) | Site oficial (revisado) |
@@ -130,11 +130,11 @@
 | <img src="logos/png/03816413.png" width="40" alt="PagueVeloz"> | 0517 | 03816413 | PagueVeloz (PAGUEVELOZ IP LTDA.) | Open Finance — PAGUEVELOZ INSTITUICAO DE PAGAMENTO LTDA |
 | <img src="logos/png/37679449.png" width="40" alt="Mercado Crédito"> | 0518 | 37679449 | Mercado Crédito (MERCADO CRÉDITO SCFI S.A.) | Open Finance — MERCADO PAGO INSTITUICAO DE PAGAMENTO LTDA |
 | <img src="logos/png/17079937.png" width="40" alt="PinBank"> | 0529 | 17079937 | PinBank (PINBANK IP) | Site oficial (revisado) |
-| <img src="logos/png/34337707.png" width="40" alt="BMP"> | 0531 | 34337707 | BMP (BMP SCD S.A.) | Open Finance — MONEY PLUS SCMEPP LTDA |
+| <img src="logos/png/34337707.png" width="40" alt="BMP"> | 0531 | 34337707 | BMP (BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL) | Open Finance — MONEY PLUS SCMEPP LTDA |
 | <img src="logos/png/00714671.png" width="40" alt="Ewally"> | 0534 | 00714671 | Ewally (EWALLY IP S.A.) | Site oficial (revisado) |
 | <img src="logos/png/20855875.png" width="40" alt="Neon"> | 0536 | 20855875 | Neon (NEON PAGAMENTOS S.A. IP) | Open Finance — Neon Pagamentos |
 | <img src="logos/png/00954288.png" width="40" alt="FGC"> | 0541 | 00954288 | FGC (FDO GARANTIDOR CRÉDITOS) | Site oficial (revisado) |
-| <img src="logos/png/18189547.png" width="40" alt="InfinitePay"> | 0542 | 18189547 | InfinitePay (CLOUDWALK IP LTDA) | Open Finance — CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA |
+| <img src="logos/png/18189547.png" width="40" alt="InfinitePay"> | 0542 | 18189547 | InfinitePay (CLOUDWALK IP S.A.) | Open Finance — CLOUDWALK INSTITUICAO DE PAGAMENTO E SERVICOS LTDA |
 | <img src="logos/png/28811341.png" width="40" alt="StoneX"> | 0554 | 28811341 | StoneX (BCO STONEX S.A.) | Site oficial (revisado) |
 | <img src="logos/png/02682287.png" width="40" alt="Pan Financeira"> | 0555 | 02682287 | Pan Financeira (PAN FINAN) | Open Finance — BANCO PAN |
 | <img src="logos/png/74014747.png" width="40" alt="Ágora"> | 0565 | 74014747 | Ágora (ÁGORA CTVM S.A.) | Open Finance — AGORA CTVM S.A. |
@@ -176,6 +176,7 @@
 | <img src="logos/png/53908413.png" width="40" alt="Kiwify"> | 0773 | 53908413 | Kiwify (KIWIFY IP) | Site oficial (revisado) |
 | <img src="logos/png/47381104.png" width="40" alt="ContaAzul"> | 0775 | 47381104 | ContaAzul (CONTAAZUL IP LTDA.) | Site oficial (revisado) |
 | <img src="logos/png/31680151.png" width="40" alt="Swap"> | 0783 | 31680151 | Swap (SWAP IP S.A.) | Open Finance — Swap Meios de Pagamentos Instituicao de Pagamento S.A. |
+| <img src="logos/png/54024532.png" width="40" alt="MAX IP"> | 0790 | 54024532 | MAX IP | Open Finance — MAX INSTITUICAO DE PAGAMENTO LTDA |
 | <img src="logos/png/61021673.png" width="40" alt="MagaluPay Financeira"> | 0793 | 61021673 | MagaluPay Financeira (MAGALUPAY SCFI S.A.) | Open Finance — Magalupay Instituicao de Pagamento S.A. |
 | <img src="logos/png/25021356.png" width="40" alt="dLocal"> | 0803 | 25021356 | dLocal (DLOCAL BRASIL IP S.A.) | Site oficial (revisado) |
 | <img src="logos/png/01722480.png" width="40" alt="Verdecard"> | — | 01722480 | Verdecard (QUERO-QUERO VERDECARD IP S.A.) | Open Finance — QUERO-QUERO VERDECARD INSTITUICAO DE PAGAMENTO S.A. |
@@ -183,7 +184,7 @@
 | <img src="logos/png/11275560.png" width="40" alt="RecargaPay"> | — | 11275560 | RecargaPay (RECARGAPAY IP LTDA.) | Open Finance — RECARGAPAY INSTITUICAO DE PAGAMENTO LTDA. |
 | <img src="logos/png/14796606.png" width="40" alt="Adyen"> | — | 14796606 | Adyen (ADYEN DO BRASIL IP LTDA.) | Site oficial (revisado) |
 | <img src="logos/png/32345784.png" width="40" alt="C6 Corretora"> | — | 32345784 | C6 Corretora (C6 CTVM LTDA.) | Open Finance — BCO C6 S.A. |
-| <img src="logos/png/38372267.png" width="40" alt="Maree"> | — | 38372267 | Maree (MAREE IP LTDA.) | Open Finance — SHOPEE |
+| <img src="logos/png/38372267.png" width="40" alt="Maree"> | — | 38372267 | Maree (MONEE IP LTDA.) | Open Finance — SHOPEE |
 | <img src="logos/png/40571694.png" width="40" alt="WISE BRASIL IP LTDA."> | — | 40571694 | WISE BRASIL IP LTDA. | Open Finance — WISE BRASIL INSTITUICAO DE PAGAMENTO LTDA |
 | <img src="logos/png/40710595.png" width="40" alt="NG.CASH"> | — | 40710595 | NG.CASH (NG CASH IP) | Site oficial (revisado) |
 | <img src="logos/png/60779196.png" width="40" alt="Crefisa Financeira"> | — | 60779196 | Crefisa Financeira (CREFISA S.A. CFI) | Open Finance — CREFISA S.A. CFI |
@@ -256,9 +257,9 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 
 ### SICOOB
 
-<img src="logos/png/04891850.png" width="56" alt="SICOOB"> — usado por **270** afiliada(s).
+<img src="logos/png/04891850.png" width="56" alt="SICOOB"> — usado por **267** afiliada(s).
 
-<details><summary>Ver afiliadas (270)</summary>
+<details><summary>Ver afiliadas (267)</summary>
 
 - `0016` CCM DESP TRÂNS SC E RS (ISPB 04715685)
 - `——` CC ARACREDI LTDA. (ISPB 00068987)
@@ -291,7 +292,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CCLA CREDINOVA LTDA. - SICOOB CREDINOVA (ISPB 01667766)
 - `——` CCLA DO PLANALTO SERRANO (ISPB 01692448)
 - `——` CCLA REGIÃO GUAXUPÉ (ISPB 01699652)
-- `——` CCLA UNIÃO CENTRO OESTE MINAS (ISPB 01703620)
 - `——` CCLA REG. CTR. E OESTE MINEIRO (ISPB 01736516)
 - `——` CCLA LAGOA DA PRATA (ISPB 01739375)
 - `——` CCLA DE BH E CIDADES POLO DE MG (ISPB 01760242)
@@ -387,7 +387,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CECM SICOOB COOPERAC (ISPB 08071414)
 - `——` CCLA UNIÃO E NEGÓCIOS  - SICOOB INTEGRAÇÃO (ISPB 08742188)
 - `——` CCLA SICOOB CREDIACIL (ISPB 08795285)
-- `——` CC DE ITAPETININGA - SICOOB CRED-ACI (ISPB 08844074)
 - `——` CECM SICOOB CRED-ACILPA (ISPB 09004796)
 - `——` CC CENTRO LESTE NORTE MARANHENSE - SICOOB CENTROLESTE (ISPB 09403026)
 - `——` CCLA DO OESTE MARANHENSE - SICOOB OESTE MARANHENSE (ISPB 09424988)
@@ -504,7 +503,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CCLA PEDRO LEOPOLDO (ISPB 71441406)
 - `——` CC SICOOB ITAPAGIPE (ISPB 71506513)
 - `——` COOP SICOOB MANTIQUEIRA (ISPB 71698674)
-- `——` COOP LIVRE ADMISSÃO DE ASSOCIADOS SICOOB CRUZ ALTA LTDA (ISPB 73326449)
 - `——` SOC CC SICOOB COOPERE (ISPB 73398646)
 - `——` CCLA ITAPIRANGA (ISPB 78483310)
 - `——` CCLAA SICOOB MAXICRÉDITO (ISPB 78825270)
@@ -535,14 +533,14 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 
 ### SICREDI
 
-<img src="logos/png/03795072.png" width="56" alt="SICREDI"> — usado por **98** afiliada(s).
+<img src="logos/png/03795072.png" width="56" alt="SICREDI"> — usado por **96** afiliada(s).
 
-<details><summary>Ver afiliadas (98)</summary>
+<details><summary>Ver afiliadas (96)</summary>
 
 - `——` COOP SICREDI NORTE SC (ISPB 02843443)
 - `——` COOP SICREDI SERIGY SE/BA (ISPB 02923389)
 - `——` COOP SICREDI MEDICRED (ISPB 02924977)
-- `——` COOP POL FED - SICREDI POL (ISPB 03000142)
+- `——` COOP SICREDI POL RS/SC (ISPB 03000142)
 - `——` COOP SICREDI CAMPO GRANDE MS/GO (ISPB 03042597)
 - `——` COOP SICREDI NOROESTE SP (ISPB 03065046)
 - `——` COOP SICREDI TRADIÇÃO RS (ISPB 03212823)
@@ -572,11 +570,9 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` COOP SICREDI OURO VERDE MT/PA (ISPB 26529420)
 - `——` COOP SICREDI INTEGRAÇÃO MT/AP/PA (ISPB 26549311)
 - `——` COOP SICREDI CELEIRO CENTRO NORTE (ISPB 26555235)
-- `——` COOP SICREDI SUDOESTE MT/PA (ISPB 32995755)
-- `——` COOP SICREDI ARAXINGU (ISPB 33021064)
-- `——` COOP SICREDI BIOMAS (ISPB 33022690)
+- `——` COOP SICREDI SUDOESTE ARAXINGU (ISPB 32995755)
 - `——` COOP SICREDI EVOLUÇÃO (ISPB 35571249)
-- `——` COOP SICREDI GRANDES RIOS (ISPB 37442605)
+- `——` COOP SICREDI GRANDES RIOS E BIOMAS (ISPB 37442605)
 - `——` COOP SICREDI EXPANSÃO (ISPB 41180092)
 - `——` COOP SICREDI CENTRO PERNAMBUCANA PE (ISPB 41255225)
 - `——` COOP SICREDI RIO GRANDE DO NORTE (ISPB 70038237)
@@ -673,7 +669,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 </details>
 
 
-<details><summary>Instituições sem logo (445) — consumidores devem usar um ícone genérico</summary>
+<details><summary>Instituições sem logo (444) — consumidores devem usar um ícone genérico</summary>
 
 - `0009` STN (ISPB 00394460)
 - `0010` CREDICOAMO (ISPB 81723108)
@@ -718,7 +714,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0180` CM CAPITAL MARKETS CCTVM LTDA (ISPB 02685483)
 - `0183` SOCRED SA - SCMEPP (ISPB 09210106)
 - `0188` ATIVA S.A. INVESTIMENTOS CCTVM (ISPB 33775974)
-- `0189` HS FINANCEIRA (ISPB 07512441)
 - `0190` SERVICOOP (ISPB 03973814)
 - `0191` NOVA FUTURA CTVM LTDA. (ISPB 04257795)
 - `0194` UNIDA DTVM LTDA (ISPB 20155248)
@@ -766,7 +761,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0382` FIDUCIA SCMEPP LTDA (ISPB 04307598)
 - `0384` GLOBAL SCM LTDA (ISPB 11165756)
 - `0385` CECM DOS TRAB.PORT. DA G.VITOR (ISPB 03844699)
-- `0387` BCO TOYOTA DO BRASIL S.A. (ISPB 03215790)
 - `0390` BCO GM S.A. (ISPB 59274605)
 - `0391` CCR DE IBIAM (ISPB 08240446)
 - `0395` F D GOLD DTVM LTDA (ISPB 08673569)
@@ -839,7 +833,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0528` CBSF DTVM -EM LIQUIDAÇÃO EXTRAJUDICIAL (ISPB 34829992)
 - `0530` SER FINANCE SCD S.A. (ISPB 47873449)
 - `0532` FUTURO SCD (ISPB 45745537)
-- `0533` SRM BANK (ISPB 22575466)
+- `0533` SRM IP S.A. (ISPB 22575466)
 - `0535` OPEA SCD (ISPB 39519944)
 - `0537` SELECT CREDIT SCMEPP LTDA. (ISPB 45756448)
 - `0538` SUDACRED SCD S.A. (ISPB 20251847)
@@ -863,7 +857,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0563` PROTEGE CASH (ISPB 40276692)
 - `0564` ANKOR CFI S.A. (ISPB 63019146)
 - `0566` FLAGSHIP IP LTDA (ISPB 23114447)
-- `0569` CONTA PRONTA IP (ISPB 12473687)
+- `0569` CONTA PRONTA IP - EM LIQUIDAÇÃO EXTRAJUDICIAL (ISPB 12473687)
 - `0571` MONTE BRAVO CTVM S.A. (ISPB 50489148)
 - `0572` ALL IN CRED SCD S.A. (ISPB 51414521)
 - `0573` OXY CH (ISPB 18282093)
@@ -903,7 +897,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0669` TRANSFERO IP LTDA. (ISPB 47133056)
 - `0670` BSN (ISPB 11491029)
 - `0671` ZERO IP (ISPB 26264220)
-- `0673` CCR DO AGRESTE ALAGOANO (ISPB 08482873)
+- `0673` CCR DO AGRESTE ALAGOANO - EM LIQUIDAÇÃO EXTRAJUDICIAL (ISPB 08482873)
 - `0674` HINOVA PAY IP S.A. (ISPB 27970567)
 - `0676` DUFRIO CFI S.A. (ISPB 35479592)
 - `0677` GOWD IP LTDA. (ISPB 33630661)
@@ -918,12 +912,12 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0686` BIZ IP LTDA. (ISPB 12481100)
 - `0687` INCO SEP S.A. (ISPB 35340796)
 - `0688` KIKAI SCD S.A. (ISPB 43978697)
-- `0690` BK IP S.A. (ISPB 16814330)
+- `0690` BK IP S.A. - EM LIQUIDACAO EXTRAJUDICIAL (ISPB 16814330)
 - `0692` ZYDI (ISPB 56198117)
 - `0693` EFEX IP (ISPB 32820711)
 - `0695` BEES IP LTDA. (ISPB 35523352)
 - `0696` LOAN BRASIL SCD S.A. (ISPB 50032584)
-- `0697` JM CORRETORA DE CÂMBIO (ISPB 45056494)
+- `0697` JM SCC LTDA (ISPB 45056494)
 - `0698` BIT SCD S.A. (ISPB 58367961)
 - `0699` BFC SCD S.A. (ISPB 59396084)
 - `0700` MW IP LTDA. - EM LIQUIDAÇÃO EXTRAJUDICIAL (ISPB 53822116)
@@ -947,23 +941,28 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0768` BECKER FINANCEIRA SA - CFI (ISPB 20443996)
 - `0770` V3 IP S.A. (ISPB 38320462)
 - `0771` WX IP LTDA. (ISPB 57824223)
-- `0772` CC MECUNP - EM LIQUIDAÇÃO EXTRAJUDICIAL (ISPB 20833992)
 - `0774` MOVA SEP S.A. (ISPB 33959738)
+- `0776` ONCRED - SCD S.A. (ISPB 44650156)
 - `0778` PB SCD (ISPB 58674454)
 - `0780` SAFETYPAY BRASIL IP LTDA (ISPB 12102128)
 - `0781` BASE DTVM (ISPB 58006471)
+- `0784` PINPAG IP S.A. (ISPB 17768068)
 - `0785` LA FINTECA IP LTDA (ISPB 53058329)
 - `0786` AWX BRASIL IP LTDA. (ISPB 52076716)
 - `0787` ATTRUS IP S/A (ISPB 10789035)
 - `0788` PROTOTYPE IP S.A. (ISPB 35713491)
 - `0789` APUSDIGITAL IP LTDA. (ISPB 57654096)
-- `0790` MAX IP (ISPB 54024532)
 - `0791` MULTIPLIKE FINANCEIRA S.A. SCFI (ISPB 62448932)
 - `0792` NIXFIN SCD (ISPB 44921281)
 - `0794` ATUAL CC LTDA (ISPB 44323831)
 - `0795` BANCO TRATON BRASIL S.A. (ISPB 52067630)
+- `0796` ASAAS CFI S.A (ISPB 48786608)
+- `0798` NSTECH IP S.A. (ISPB 01648418)
 - `0804` MÊNTORE IP S.A. (ISPB 32343119)
 - `0805` BCO DES. DE MG S.A. (ISPB 38486817)
+- `0807` GUARDIAN SCD S.A. (ISPB 63822040)
+- `0808` RENDIMENTO SCD (ISPB 40867163)
+- `0810` 99PAY SCFI (ISPB 59379565)
 - `——` CC SERV. MUN SANTO ANDRÉ SP - CECRESA (ISPB 00512839)
 - `——` APE POUPEX (ISPB 00655522)
 - `——` CECM DOS FUNCIONARIOS DA COMIGO (ISPB 01062439)
@@ -972,7 +971,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` COOP UNIPRIME SUL (ISPB 01572667)
 - `——` COOP DO ESTADO DO ACRE LTDA. (ISPB 01608685)
 - `——` CCLA VALE DO PARANAPANEMA (ISPB 01637949)
-- `——` NSTECH IP S.A. (ISPB 01648418)
 - `——` UNIPRIME DO IGUAÇU - CC POUP INV (ISPB 01848322)
 - `——` CECM SERV POD JUD TCE ORG PUBL MUN EST FED RJ (ISPB 02000895)
 - `——` COOP CENTRO NORTE BRASILEIRO (ISPB 02282709)
@@ -981,7 +979,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` COOP ÚNILOS (ISPB 02405189)
 - `——` CREDISIS CREDIARI COOP LTDA. (ISPB 03222753)
 - `——` CCLA DO SUL CATARINENSE (ISPB 03427097)
-- `——` CC DO NORTE CATARINENSE (ISPB 03461243)
 - `——` CCM SERV PUBLICOS - CREDI SP (ISPB 03612679)
 - `——` CECM EMP INST SF SÃO PAULO CAM (ISPB 03674133)
 - `——` VOLUS IP LTDA. (ISPB 03817702)
@@ -1004,7 +1001,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CCLA SANTA CRUZ PALMEIRAS (ISPB 06910457)
 - `——` CREDISIS COOPESA (ISPB 06975532)
 - `——` BOKU NETWORK BRASIL IP (ISPB 07115294)
-- `——` HYPER WALLET IP LTDA (ISPB 07136847)
 - `——` AUTHPAY INSTITUICAO DE PAGAMENTO LTDA (ISPB 07398335)
 - `——` CREDISIS/CREDISUL COOPERATIVA DE CRÉDITO (ISPB 07494300)
 - `——` COOP EMPRECRED LTDA. (ISPB 07502031)
@@ -1034,7 +1030,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` COOP V. ALTO VALE (ISPB 16779741)
 - `——` APTARE IP (ISPB 16876258)
 - `——` MAGEN IP LTDA. (ISPB 17028875)
-- `——` PINPAG IP S.A. (ISPB 17768068)
 - `——` PAGCERTO IP LTDA. (ISPB 17819084)
 - `——` E2E PAY INSTITUICAO DE PAGAMEN (ISPB 18639407)
 - `——` COOP UNIPRIME PIF PAF (ISPB 20062766)
@@ -1053,7 +1048,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` PAYMEE BRASIL IP S.A. (ISPB 28683892)
 - `——` WORK 8 INSTITUIÇÃO DE PAGAMENT (ISPB 29408213)
 - `——` ONLY UP (ISPB 29477089)
-- `——` SERVNET IP LTDA. (ISPB 29759316)
+- `——` SERVNET IP LTDA (ISPB 29759316)
 - `——` MOUNT PAY IP LTDA (ISPB 31166683)
 - `——` CONPAY IP S.A. (ISPB 31531997)
 - `——` ADOPAY INSTITUICAO DE PAGAMENT (ISPB 31841474)
@@ -1065,14 +1060,13 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CCLA CENTRO-SUL GOIANO (ISPB 33579731)
 - `——` CCLA ANÁPOLIS E REGIÃO (ISPB 33615055)
 - `——` B91 (ISPB 33735811)
-- `——` SIMPAY IP (ISPB 33982918)
 - `——` ASTROPAY (ISPB 34006497)
 - `——` KREDIT IP S/A (ISPB 34678263)
 - `——` BITSO IP LTDA (ISPB 35136120)
 - `——` A27 IP S/A (ISPB 35534511)
-- `——` SAQ IP LTDA. (ISPB 35535240)
 - `——` UNLIMIT IP LTDA. (ISPB 35542555)
-- `——` ENOQ PAY (ISPB 35990763)
+- `——` YATO PAY (ISPB 35990763)
+- `——` EXTRATTA IP (ISPB 36000836)
 - `——` APROMS NET IP LTDA. (ISPB 37168145)
 - `——` BASS PAGO (ISPB 37293930)
 - `——` CCLA CENTRO BRASILEIRA LTDA. (ISPB 37395399)
@@ -1081,8 +1075,8 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` GERU SCD S.A. (ISPB 37763847)
 - `——` OWEM PAY (ISPB 37839059)
 - `——` NUVENDE (ISPB 38297374)
-- `——` MASTERBARTER (ISPB 39715262)
-- `——` MINHA KONTA (ISPB 39929224)
+- `——` GIROPAY IP S.A. (ISPB 39715262)
+- `——` MINHA KONTA IP LTDA. (ISPB 39929224)
 - `——` BNS CAPITAL PAGAMENTOS LTDA (ISPB 40557732)
 - `——` JRM2 (ISPB 40735713)
 - `——` PAY BROKERS IP (ISPB 40820176)
@@ -1090,6 +1084,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` CLARA IP (ISPB 41538335)
 - `——` CECM SERV MUN POÇOS DE CALDAS (ISPB 41791005)
 - `——` CCLA ALTO SÃO FRANCISCO (ISPB 41805003)
+- `——` QYON IP LTDA. (ISPB 42547503)
 - `——` GOOGLE PAY BRASIL IP LTDA. (ISPB 43394419)
 - `——` COOP UNIPRIME CREDICANA (ISPB 44373041)
 - `——` ZIMPLER BRASIL IP LTDA. (ISPB 44704839)

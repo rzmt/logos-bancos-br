@@ -642,10 +642,10 @@
     "compe4": "0507",
     "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
     "cnpj": "09089356000118",
-    "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-    "sourceSha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
+    "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+    "sourceSha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
     "svg": true,
-    "updatedAt": "2026-07-17"
+    "updatedAt": "2026-12-21"
   },
   "37241230": {
     "compe4": "0404",
@@ -687,10 +687,10 @@
     "compe4": null,
     "org": "SHOPEE",
     "cnpj": "38372267000182",
-    "uri": "https://deo.shopeemobile.com/shopee/shopee-shopeepayfe-live-id/homepage/common/ic_maree_logo_svg.svg",
-    "sourceSha256": "1474967cb269ce03c36980deea6d851b1245297ce52bedf85fe2c31609235f52",
+    "uri": "https://deo.shopeemobile.com/shopee/shopee-shopeepayfe-live-br/wallet/shopee_logo.svg",
+    "sourceSha256": "4e2607eff427a5ba6127c9394ac7b8867580a05eecca082336685ba83df1dd84",
     "svg": true,
-    "updatedAt": "2026-08-10"
+    "updatedAt": "2026-12-21"
   },
   "39664698": {
     "compe4": "0428",
@@ -826,6 +826,15 @@
     "sourceSha256": "fbf97f13aaf8862ddd322e9ac4c5bbb523ca00fa0f35ad77c549ff2b6a8f05b3",
     "svg": true,
     "updatedAt": "2026-07-17"
+  },
+  "54024532": {
+    "compe4": "0790",
+    "org": "MAX INSTITUICAO DE PAGAMENTO LTDA",
+    "cnpj": "54024532000198",
+    "uri": "https://open-finance.max.com.br/brand/max-logo.svg",
+    "sourceSha256": "30927fd10938195be781d735b869b96c7b8124fdae2343878b06110d25ddecb4",
+    "svg": true,
+    "updatedAt": "2026-12-21"
   },
   "54403563": {
     "compe4": "0213",
@@ -1605,10 +1614,10 @@
     "compe4": "0364",
     "org": "EFI S.A. - INSTITUICAO DE PAGAMENTO",
     "cnpj": "09089356000118",
-    "uri": "https://gerencianet-pub-prod-1.s3.amazonaws.com/openbanking/efi-by-gn-512x512.svg",
-    "sourceSha256": "185517da3805bc5c910f62920d22b2d69651f70dcd380ce1ec9ba8b242d2f8c0",
+    "uri": "https://gerencianet-pub-prod-1.s3.us-east-1.amazonaws.com/openbanking/logo_efi.svg",
+    "sourceSha256": "55f9890b30e4b534bf524fb15752c8416b4ab510d957378754a86b3746d33096",
     "svg": true,
-    "updatedAt": "2026-07-17"
+    "updatedAt": "2026-12-21"
   },
   "09274232": {
     "compe4": "0014",

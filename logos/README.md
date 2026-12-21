@@ -43,8 +43,8 @@ Para ver as imagens, use a [galeria com busca](https://rzmt.github.io/logos-banc
 | BMG (BCO BMG S.A.) | 0318 | 61186680 | [png](png/61186680.png) · [svg](svg/61186680.svg) |
 | BMG Consignado (BANCO BMG CONSIGNADO S.A.) | 0250 | 50585090 | [png](png/50585090.png) · [svg](svg/50585090.svg) |
 | BMG Soluções Financeiras (BANCO BMG SOLUÇÕES FINANCEIRAS S.A.) | 0233 | 62421979 | [png](png/62421979.png) · [svg](svg/62421979.svg) |
-| BMP (BMP SCD S.A.) | 0531 | 34337707 | [png](png/34337707.png) · [svg](svg/34337707.svg) |
-| BMP (BMP SCMEPP LTDA) | 0274 | 11581339 | [png](png/11581339.png) · [svg](svg/11581339.svg) |
+| BMP (BMP SCD S.A. - EM LIQUIDAÇÃO EXTRAJUDICIAL) | 0531 | 34337707 | [png](png/34337707.png) · [svg](svg/34337707.svg) |
+| BMP (BMP SCMEPP LTDA - EM LIQUIDAÇÃO EXTRAJUDICIAL) | 0274 | 11581339 | [png](png/11581339.png) · [svg](svg/11581339.svg) |
 | BNDES | 0007 | 33657248 | [png](png/33657248.png) · [svg](svg/33657248.svg) |
 | BNP Paribas (BCO BNP PARIBAS BRASIL S A) | 0752 | 01522368 | [png](png/01522368.png) · [svg](svg/01522368.svg) |
 | BNY Mellon (BNY MELLON BCO S.A.) | 0017 | 42272526 | [png](png/42272526.png) |
@@ -100,7 +100,7 @@ Para ver as imagens, use a [galeria com busca](https://rzmt.github.io/logos-banc
 | Guanabara (BCO GUANABARA S.A.) | 0612 | 31880826 | [png](png/31880826.png) · [svg](svg/31880826.svg) |
 | HSBC (BCO HSBC S.A.) | 0269 | 53518684 | [png](png/53518684.png) · [svg](svg/53518684.svg) |
 | iFood Pago (IFOOD PAGO IP) | 0595 | 19468242 | [png](png/19468242.png) · [svg](svg/19468242.svg) |
-| InfinitePay (CLOUDWALK IP LTDA) | 0542 | 18189547 | [png](png/18189547.png) · [svg](svg/18189547.svg) |
+| InfinitePay (CLOUDWALK IP S.A.) | 0542 | 18189547 | [png](png/18189547.png) · [svg](svg/18189547.svg) |
 | Inter (BANCO INTER) | 0077 | 00416968 | [png](png/00416968.png) · [svg](svg/00416968.svg) |
 | Intex Bank (INTEX BANK BCO DE CÂMBIO S.A.) | 0143 | 02992317 | [png](png/02992317.png) |
 | Itaú (ITAÚ UNIBANCO S.A.) | 0341 | 60701190 | [png](png/60701190.png) · [svg](svg/60701190.svg) |
@@ -115,7 +115,8 @@ Para ver as imagens, use a [galeria com busca](https://rzmt.github.io/logos-banc
 | Listo (LISTO SCD S.A.) | 0397 | 34088029 | [png](png/34088029.png) · [svg](svg/34088029.svg) |
 | MagaluPay | 0396 | 13884775 | [png](png/13884775.png) · [svg](svg/13884775.svg) |
 | MagaluPay Financeira (MAGALUPAY SCFI S.A.) | 0793 | 61021673 | [png](png/61021673.png) · [svg](svg/61021673.svg) |
-| Maree (MAREE IP LTDA.) |  | 38372267 | [png](png/38372267.png) · [svg](svg/38372267.svg) |
+| Maree (MONEE IP LTDA.) |  | 38372267 | [png](png/38372267.png) · [svg](svg/38372267.svg) |
+| MAX IP | 0790 | 54024532 | [png](png/54024532.png) · [svg](svg/54024532.svg) |
 | Mercado Bitcoin (MERCADO BITCOIN IP LTDA) | 0576 | 11351086 | [png](png/11351086.png) · [svg](svg/11351086.svg) |
 | Mercado Crédito (MERCADO CRÉDITO SCFI S.A.) | 0518 | 37679449 | [png](png/37679449.png) · [svg](svg/37679449.svg) |
 | Mercado Pago (MERCADO PAGO IP LTDA.) | 0323 | 10573521 | [png](png/10573521.png) · [svg](svg/10573521.svg) |
@@ -178,7 +179,7 @@ Para ver as imagens, use a [galeria com busca](https://rzmt.github.io/logos-banc
 | Tribanco (BCO TRIANGULO S.A.) | 0634 | 17351180 | [png](png/17351180.png) · [svg](svg/17351180.svg) |
 | UBS (BCO UBS BRASIL) | 0505 | 32062580 | [png](png/32062580.png) |
 | UBS BB (UBS BB BI S.A.) | 0129 | 18520834 | [png](png/18520834.png) |
-| UBS BB Corretora (UBS BB CCTVM S.A.) | 0015 | 02819125 | [png](png/02819125.png) |
+| UBS BB Corretora (UBS BB CTVM) | 0015 | 02819125 | [png](png/02819125.png) |
 | UBS Corretora (UBS (BRASIL) CORRETORA DE VALORES S.A.) | 0011 | 61809182 | [png](png/61809182.png) |
 | Unicred (sistema cooperativo) |  |  | [png](png/00315557.png) · [svg](svg/00315557.svg) |
 | Unicred (UNICRED DO BRASIL) | 0136 | 00315557 | [png](png/00315557.png) · [svg](svg/00315557.svg) |
