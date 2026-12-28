@@ -101,8 +101,8 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.22.0",
-    "@biomejs/biome": "^2.6.11",
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@biomejs/biome": "^2.6.12",
     "@types/node": "^26.6.12",
     "sharp": "^0.35.6",
     "tsup": "^9.0.0",
