@@ -1253,8 +1253,8 @@
       "ispb": "09512542",
       "compe": "127",
       "compe4": "0127",
-      "name": "Codepe Corretora de Valores e Câmbio S.A.",
-      "shortName": "CODEPE CVC S.A.",
+      "name": "CODEPE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "shortName": "CODEPE CTVM S.A.",
       "displayName": null,
       "pix": null,
       "logo": null
@@ -4896,16 +4896,6 @@
       "logo": null
     },
     {
-      "ispb": "47593544",
-      "compe": "522",
-      "compe4": "0522",
-      "name": "RED SOCIEDADE DE CRÉDITO DIRETO S.A.",
-      "shortName": "RED SCD S.A.",
-      "displayName": null,
-      "pix": null,
-      "logo": null
-    },
-    {
       "ispb": "44292580",
       "compe": "523",
       "compe4": "0523",
@@ -6859,13 +6849,7 @@
       "name": "ZYDI SOCIEDADE DE CRÉDITO DIRETO S.A.",
       "shortName": "ZYDI",
       "displayName": null,
-      "pix": {
-        "spiParticipationType": "Indireta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Sociedade de Crédito Direto",
-        "authorizedByBcb": true
-      },
+      "pix": null,
       "logo": null
     },
     {

@@ -9371,23 +9371,6 @@
       "logo": null
     },
     {
-      "ispb": "29477089",
-      "compe": null,
-      "compe4": null,
-      "cnpj": "29477089000163",
-      "name": "ONLY UP",
-      "shortName": "ONLY UP",
-      "displayName": null,
-      "pix": {
-        "spiParticipationType": "Indireta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-        "authorizedByBcb": false
-      },
-      "logo": null
-    },
-    {
       "ispb": "29759316",
       "compe": null,
       "compe4": null,
@@ -10334,23 +10317,6 @@
       "logo": null
     },
     {
-      "ispb": "37839059",
-      "compe": null,
-      "compe4": null,
-      "cnpj": "37839059000188",
-      "name": "OWEM PAY",
-      "shortName": "OWEM PAY",
-      "displayName": null,
-      "pix": {
-        "spiParticipationType": "Indireta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Instituição de Pagamento não sujeita à autorização pelo BCB",
-        "authorizedByBcb": false
-      },
-      "logo": null
-    },
-    {
       "ispb": "38297374",
       "compe": null,
       "compe4": null,
@@ -10454,23 +10420,6 @@
         "pixParticipationType": "Facultativa",
         "modality": "Provedor de Conta Transacional",
         "institutionType": "Instituição de Pagamento",
-        "authorizedByBcb": false
-      },
-      "logo": null
-    },
-    {
-      "ispb": "40557732",
-      "compe": null,
-      "compe4": null,
-      "cnpj": "40557732000100",
-      "name": "BNS CAPITAL PAGAMENTOS LTDA",
-      "shortName": "BNS CAPITAL PAGAMENTOS LTDA",
-      "displayName": null,
-      "pix": {
-        "spiParticipationType": "Indireta",
-        "pixParticipationType": "Facultativa",
-        "modality": "Provedor de Conta Transacional",
-        "institutionType": "Instituição de Pagamento não sujeita à autorização pelo BCB",
         "authorizedByBcb": false
       },
       "logo": null
