@@ -2,7 +2,7 @@
 
 > Arquivo gerado automaticamente pelo pipeline (`npm run pipeline`) — não editar à mão.
 
-**181** instituições com logo próprio · **438** afiliadas usando o logo do seu sistema cooperativo · **444** sem logo nas fontes oficiais.
+**181** instituições com logo próprio · **438** afiliadas usando o logo do seu sistema cooperativo · **440** sem logo nas fontes oficiais.
 
 ## Logos próprios
 
@@ -669,7 +669,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 </details>
 
 
-<details><summary>Instituições sem logo (444) — consumidores devem usar um ícone genérico</summary>
+<details><summary>Instituições sem logo (440) — consumidores devem usar um ícone genérico</summary>
 
 - `0009` STN (ISPB 00394460)
 - `0010` CREDICOAMO (ISPB 81723108)
@@ -695,7 +695,7 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0099` UNIPRIME COOPCENTRAL LTDA. (ISPB 03046391)
 - `0124` BCO WOORI BANK DO BRASIL S.A. (ISPB 15357060)
 - `0126` BR PARTNERS BI (ISPB 13220493)
-- `0127` CODEPE CVC S.A. (ISPB 09512542)
+- `0127` CODEPE CTVM S.A. (ISPB 09512542)
 - `0128` BRAZA BANK S.A. BCO DE CÂMBIO (ISPB 19307785)
 - `0130` CARUANA SCFI (ISPB 09313766)
 - `0131` TULLETT PREBON BRASIL CVC LTDA (ISPB 61747085)
@@ -825,7 +825,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `0519` LIONS TRUST DTVM (ISPB 40768766)
 - `0520` SOMAPAY SCD S.A. (ISPB 44705774)
 - `0521` PEAK SEP S.A. (ISPB 44019481)
-- `0522` RED SCD S.A. (ISPB 47593544)
 - `0523` HR DIGITAL SCD (ISPB 44292580)
 - `0524` WNT CAPITAL DTVM (ISPB 45854066)
 - `0526` MONETARIE SCD (ISPB 46026562)
@@ -1047,7 +1046,6 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` VALEPAY BRASIL IP (ISPB 28220872)
 - `——` PAYMEE BRASIL IP S.A. (ISPB 28683892)
 - `——` WORK 8 INSTITUIÇÃO DE PAGAMENT (ISPB 29408213)
-- `——` ONLY UP (ISPB 29477089)
 - `——` SERVNET IP LTDA (ISPB 29759316)
 - `——` MOUNT PAY IP LTDA (ISPB 31166683)
 - `——` CONPAY IP S.A. (ISPB 31531997)
@@ -1073,11 +1071,9 @@ Afiliadas de sistemas de marca única usam o logo do sistema (regra curada — u
 - `——` INOVANTI IP S.A. (ISPB 37511258)
 - `——` CCLA DE PALMEIRAS E REGIÃO (ISPB 37631058)
 - `——` GERU SCD S.A. (ISPB 37763847)
-- `——` OWEM PAY (ISPB 37839059)
 - `——` NUVENDE (ISPB 38297374)
 - `——` GIROPAY IP S.A. (ISPB 39715262)
 - `——` MINHA KONTA IP LTDA. (ISPB 39929224)
-- `——` BNS CAPITAL PAGAMENTOS LTDA (ISPB 40557732)
 - `——` JRM2 (ISPB 40735713)
 - `——` PAY BROKERS IP (ISPB 40820176)
 - `——` BIPA IP (ISPB 40910463)
